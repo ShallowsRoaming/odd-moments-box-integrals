@@ -1,6 +1,6 @@
 # On the Odd Moments of Six- and Seven-Dimensional Box Integrals
 
-Reproduction archive for manuscript version 1.3. [Paper on alphaXiv](https://www.alphaxiv.org/abs/2612.odd-moments-box-integrals).
+Reproduction archive for manuscript version 1.5. The supplied manuscript PDF is available in the [v1.5 release](https://github.com/ShallowsRoaming/odd-moments-box-integrals/releases/tag/v1.5). [Paper on alphaXiv](https://www.alphaxiv.org/abs/2612.odd-moments-box-integrals).
 
 The manuscript establishes a hyperdegree bound of three for the box integrals B₆(s) and B₇(s) at every nonpolar odd integer s, using meromorphic continuation outside the convergence domain. For convergent odd moments it gives terminating sums for the rational coefficients of a fixed basis expressed in logarithms and classical polylogarithms at algebraic arguments. It includes explicit formulas for B₆(1) and B₇(1) and algebraic and interval certificates for the branch data.
 
@@ -42,7 +42,7 @@ bash verify.sh
 
 The quick suite checks rational coefficients, compares the stored branch tables exactly, and runs numerical comparisons and the three evaluations above. The full suite also runs the exact structure checks and the algebraic, root, logarithm, and polylogarithm branch certificates for both dimensions. The polylogarithm path certificates can take substantially longer than the quick checks. The manuscript appendix describes the scope of each certificate.
 
-The v1.3 release check passed the quick suite on Windows with Python 3.12.12 and the pinned dependencies. The manuscript compiled to 25 pages with pdfLaTeX. The full certificate suite was not rerun for this release.
+The v1.5 manuscript compiled to 26 pages with pdfLaTeX. The quick suite passed on Windows with Python 3.12.12 and the pinned dependencies. The full certificate suite was not rerun for this release.
 
 ## Licensing
 
