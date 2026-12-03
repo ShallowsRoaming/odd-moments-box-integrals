@@ -48,4 +48,4 @@ The v1.3 release check passed the quick suite on Windows with Python 3.12.12 and
 
 The manuscript and its LaTeX source (`main.tex`) are licensed under [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/). For attribution, cite the title, version, and manuscript link above.
 
-This archive grants no separate software license. The CC BY 4.0 notice applies only to the manuscript and its LaTeX source. The Python dependencies are installed separately under their respective licenses.
+The Python code in `anc/` and the verification script `verify.sh` are licensed under the [MIT License](LICENSE-CODE). This license also applies to the same code in the v1.3 release. The Python dependencies are installed separately under their respective licenses.
